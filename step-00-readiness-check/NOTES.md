@@ -15,7 +15,7 @@
 
 | Check | Passed? | What I Read |
 |-------|---------|-------------|
-| 1. Git & GitHub | Partial | Fork and clone completed using GitHub Desktop. Commit, tag, and push are still pending. |
+| 1. Git & GitHub | Yes | Fork, clone, commit, tag, and push completed successfully using GitHub Desktop. |
 | 2. The Terminal | Partial | Node v24.22.2, npm v11.19.1, Git v2.55.0 verified. cf CLI not installed yet. |
 | 3. Reading TypeScript | Yes | Completed all 3 checkStock questions after learning validation, await, and HTTP error handling. |
 | 4. HTTP, JSON & APIs | Yes | Ran curl.exe against GitHub API. Received HTTP 200, JSON response, default_branch: main. Understood HTTP 200 and 404. |
